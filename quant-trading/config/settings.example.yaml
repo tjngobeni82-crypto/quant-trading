@@ -1,0 +1,17 @@
+---
+mode: paper
+broker: example_broker
+data_source: yfinance
+
+strategy:
+  smc:
+    poi_proximity_pct: 0.5
+    max_lookback_bars: 500
+  risk:
+    risk_per_trade_pct: 1.0
+    max_daily_drawdown_pct: 3.0
+    max_open_trades: 3
+
+logging:
+  trade_log: logs/trades.log
+  error_log: logs/errors.log
